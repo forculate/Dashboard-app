@@ -1,4 +1,10 @@
 import streamlit as st
+st.set_page_config(
+    page_title="Sami Dashboard",
+    page_icon="image",
+    layout="wide"
+)
+import streamlit as st
 import pandas as pd
 from datetime import date
 import os
@@ -27,7 +33,13 @@ if not st.session_state.logged_in:
         else:
             st.error("❌ Invalid username or password.")
     st.stop()
-
+with st.sidebar:
+    st.image("your_logo.png", width=150)
+    st.markdown("### Sami Analytics")
+    st.markdown("Your trusted dashboard for smart decisions.")
+    st.markdown("---")
+    st.markdown("📞 03009280500")
+    st.markdown("🌐 www.vpsmust.com")
 # --- Dashboard Starts After Login ---
 st.title("📊 Dashboard App")
 
