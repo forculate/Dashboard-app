@@ -35,7 +35,7 @@ if not st.session_state.logged_in:
     st.stop()
 with st.sidebar:
     st.image("your_logo.png", width=150)
-    st.markdown("### Sami Analytics")
+    st.markdown("### VPS MUST")
     st.markdown("Your trusted dashboard for smart decisions.")
     st.markdown("---")
     st.markdown("📞 03009280500")
@@ -114,4 +114,5 @@ if not df.empty:
     if st.button("🗑️ حذف کریں"):
         df = df.drop(index=selected_index).reset_index(drop=True)
         df.to_csv(csv_file, index=False)
+
         st.success("ریکارڈ حذف ہو گیا!")
